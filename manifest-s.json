@@ -1,0 +1,33 @@
+{
+ "name": "Swapna",
+ "short_name": "Swapna",
+ "description": "Some ವಾದ — ವಾದ ಸ್ವಲ್ಪ, ಸಂವಾದ ಜಾಸ್ತಿ",
+ "lang": "kn",
+ "id": "./?app=somevaada-s",
+ "start_url": "./",
+ "scope": "./",
+ "display": "standalone",
+ "orientation": "portrait",
+ "background_color": "#ffd3e6",
+ "theme_color": "#d63f8c",
+ "icons": [
+  {
+   "src": "icon-s-192.png",
+   "sizes": "192x192",
+   "type": "image/png",
+   "purpose": "any"
+  },
+  {
+   "src": "icon-s-512.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "any"
+  },
+  {
+   "src": "icon-s-512.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "maskable"
+  }
+ ]
+}
